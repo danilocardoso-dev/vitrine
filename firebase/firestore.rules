@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Como todo acesso de leitura/escrita passa pelo backend Node.js via Firebase Admin SDK,
+    // bloqueamos acesso direto de clientes ao Firestore por padrão para proteger multi-tenancy e coleção users.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

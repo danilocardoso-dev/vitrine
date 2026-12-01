@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffedd5"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="290" y="150" width="220" height="270" rx="22" fill="#7c2d12"/>
+  <rect x="315" y="185" width="170" height="115" rx="12" fill="#fef3c7"/>
+  <circle cx="400" cy="242" r="28" fill="#7c2d12"/>
+  <path d="M396 222 Q405 242 396 262" stroke="#fef3c7" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="400" y="485" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#7c2d12">Café Especial 250g</text>
+  <text x="400" y="525" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#9a3412">Torra média • Notas de caramelo</text>
+</svg>

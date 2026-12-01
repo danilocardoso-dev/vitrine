@@ -1,0 +1,11 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Uploads são realizados exclusivamente pelo backend Node.js (Admin SDK)
+    // e as imagens usam download token URL gerada no upload.
+    match /{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
